@@ -29,7 +29,7 @@ Each file is named after the game's **Title ID** and can hold one or more patche
 ## 🚀 How to use
 
 1. Download and set up [CheatRunner](https://github.com/notmaj0r/CheatRunner).
-2. Find your game's Title ID (`CUSAXXXXX` for PS4, `PPSAXXXXX` for PS5).
+2. Find your game's Title ID (`CUSAXXXXX` for PS5, `PP5` for PS5).
 3. Download the matching `.xml` file from the right folder (`xml` or `xml_prospero`).
 4. Put it in CheatRunner's patch folder.
 5. Launch the game and enable the patch you want.
@@ -92,7 +92,7 @@ This is just an example:
 
 ```
 Game: God of War
-Platform: PS4
+Platform: PS5
 TITLE ID: CUSAXXXXX
 UPDATE: 1.22
 Tested working with CheatRunner? Yes!
